@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">SelfReminder</string>
+
+    <!-- Onboarding -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="onboarding_p1_title">Manage Your Tasks</string>
+    <string name="onboarding_p1_body">Add, edit and organise tasks with optional sub-tasks to keep your work structured.</string>
+    <string name="onboarding_p2_title">Never Miss a Reminder</string>
+    <string name="onboarding_p2_body">Set reminders with flexible recurrence. Snooze or postpone when you\'re not ready.</string>
+    <string name="onboarding_p3_title">Recycle Bin</string>
+    <string name="onboarding_p3_body">Completed and dismissed tasks land in the Recycle Bin. Restore them any time within 30 days.</string>
+
+    <!-- Task List -->
+    <string name="search_hint">Search tasks…</string>
+    <string name="no_tasks">No tasks yet</string>
+    <string name="no_tasks_hint">Tap + to add your first task</string>
+
+    <!-- Task Detail -->
+    <string name="new_task">New Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="set_due_date">Set due date</string>
+    <string name="set_reminder">Set reminder</string>
+    <string name="sub_tasks">Sub-tasks</string>
+    <string name="add">Add</string>
+    <string name="sub_task_title_hint">Sub-task title</string>
+    <string name="migrate_reminder_title">Task has a reminder</string>
+    <string name="migrate_reminder_body">This task now has sub-tasks. Would you like to move the reminder to all sub-tasks?</string>
+    <string name="yes_move">Yes, move it</string>
+    <string name="keep_on_task">Keep on task</string>
+
+    <!-- Recurrence -->
+    <string name="recurrence_title">Repeat reminder</string>
+    <string name="recurrence_none">No repeat</string>
+    <string name="recurrence_daily">Daily</string>
+    <string name="recurrence_weekly">Weekly</string>
+    <string name="recurrence_monthly">Monthly</string>
+    <string name="recurrence_custom">Custom interval</string>
+    <string name="recurrence_custom_days">Every %d days</string>
+    <string name="recurrence_interval_days">Interval (days)</string>
+
+    <!-- Recycle Bin -->
+    <string name="recycle_bin">Recycle Bin</string>
+    <string name="recycle_bin_empty">Recycle Bin is empty</string>
+    <string name="empty_bin">Empty Bin</string>
+    <string name="empty_bin_title">Empty Recycle Bin?</string>
+    <string name="empty_bin_body">All items will be permanently deleted. This cannot be undone.</string>
+    <string name="delete_all">Delete All</string>
+    <string name="delete_permanently_title">Delete permanently?</string>
+    <string name="delete_permanently_body">This task and all its sub-tasks will be permanently deleted.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Reminders</string>
+    <string name="notification_channel_description">Task and sub-task reminder notifications</string>
+    <string name="reminder_notification_text">Tap to view your task</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Snooze -->
+    <string name="snooze_for">Snooze for…</string>
+    <string name="snooze_5min">5 minutes</string>
+    <string name="snooze_10min">10 minutes</string>
+    <string name="snooze_15min">15 minutes</string>
+    <string name="snooze_30min">30 minutes</string>
+    <string name="snooze_1hour">1 hour</string>
+    <string name="snooze_2hours">2 hours</string>
+    <string name="snooze_tomorrow">Tomorrow (same time)</string>
+    <string name="snooze_custom">Custom…</string>
+
+    <!-- Filter / Sort -->
+    <string name="sort_by">Sort by</string>
+    <string name="sort_created_date">Creation date (newest first)</string>
+    <string name="sort_due_date">Due date (nearest first)</string>
+    <string name="sort_title">Title (A–Z)</string>
+    <string name="filter_by">Filter</string>
+    <string name="filter_has_reminder">Has reminder</string>
+    <string name="filter_has_subtasks">Has sub-tasks</string>
+    <string name="reset">Reset</string>
+    <string name="apply">Apply</string>
+    <string name="ok">OK</string>
+
+    <!-- Permissions -->
+    <string name="exact_alarm_permission_title">Exact alarm permission required</string>
+    <string name="exact_alarm_permission_body">SelfReminder needs permission to schedule exact alarms so your reminders fire on time. Please enable it in Settings.</string>
+    <string name="open_settings">Open Settings</string>
+</resources>

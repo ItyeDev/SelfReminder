@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.ittay.selfreminder.app-mergeDebugResources-64:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ittay\\.gradle\\caches\\8.9\\transforms\\244608a0d194671183a843ab15d40d1b\\transformed\\core-splashscreen-1.0.1\\res\\values-night-v8\\values-night-v8.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "85",
+                        "endOffsets": "136"
+                    }
+                }
+            ]
+        }
+    ]
+}
